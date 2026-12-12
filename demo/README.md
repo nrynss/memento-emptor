@@ -7,7 +7,9 @@ end: product.md's demo (steps 0-7) against the hosted services. One
 shopper, one layer, two agents and two read-only apps. The run record is
 [`RUN-6.md`](RUN-6.md) and its evidence is in [`evidence/run-6/`](evidence/run-6/).
 
-## What runs where
+## What ran where
+
+The hosted services are now offline. The addresses below are the record of the run.
 
 | Piece | Address | What the demo reads from it |
 |---|---|---|

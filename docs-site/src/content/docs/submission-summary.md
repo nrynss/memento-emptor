@@ -28,11 +28,9 @@ for. The layer never moves money.
 
 - The demo video (2:55):
   [youtube.com/watch?v=N31hivEIdrc](https://www.youtube.com/watch?v=N31hivEIdrc)
-- The hosted demo and judges' start page:
-  [memento-emptor.onrender.com/judges](https://memento-emptor.onrender.com/judges)
-- The merchant app:
-  [memento-merchant.onrender.com](https://memento-merchant.onrender.com)
-- The code, with setup steps a judge can follow:
+- The hosted demo is offline. The README's steps run the layer locally with no
+  key.
+- The code, with those setup steps:
   [github.com/nrynss/memento-emptor](https://github.com/nrynss/memento-emptor)
 
 ## Built on

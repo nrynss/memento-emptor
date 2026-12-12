@@ -15,13 +15,15 @@ disagree, the run record wins.
 
 ## What runs where
 
-| Piece | Where it runs | What the demo reads from it |
+The hosted services are now offline. This is how the recorded run was set up.
+
+| Piece | Where it ran | What the demo read from it |
 |---|---|---|
-| The layer's edge | `https://memento-emptor.onrender.com` | Recall, `product_fit`, the ledger reads, corrections, feedback, pooling |
+| The layer's edge | A Render web service | Recall, `product_fit`, the ledger reads, corrections, feedback, pooling |
 | The reference agent | A hosted agent deployment | The correction turn, then the feedback turn |
 | The second agent | A separate hosted deployment | One fresh conversation: does it honour a correction it never saw? |
-| The evidence ledger | `https://memento-emptor.onrender.com/ledger` and `/belief` | With a shopper link token the page reads the layer live and labels its source; without one it replays the demo story, labelled as a replay |
-| The merchant app | `https://memento-merchant.onrender.com` | The live pool through `product_fit`, and the counts behind a status |
+| The evidence ledger | The same service, at `/ledger` and `/belief` | With a shopper link token the page reads the layer live and labels its source; without one it replays the demo story, labelled as a replay |
+| The merchant app | A second Render web service | The live pool through `product_fit`, and the counts behind a status |
 
 Keys come from the system keyring. Raw answers and full trace ids stay in
 `demo/out/`, which is git-ignored; the committed evidence is redacted and uses

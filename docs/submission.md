@@ -88,13 +88,9 @@ One more was found by this project and fixed upstream after the pin. **#241**: t
 
 ## Try it
 
-The hosted demo needs no setup:
+The hosted demo is offline. The video shows it running.
 
-- Layer and ledger: `https://memento-emptor.onrender.com`
-- Merchant app: `https://memento-merchant.onrender.com`
-- Judges' start-here page: `https://memento-emptor.onrender.com/judges`
-
-A judge can also build from a clean clone. The README has the steps: `npm ci` in `web`, `merchant` and `docs-site`, then `./tools/check.sh`. A local layer run needs no key. The fixture embedder computes vectors in process.
+The project builds from a clean clone. The README has the steps: `npm ci` in `web`, `merchant` and `docs-site`, then `./tools/check.sh`. A local layer run needs no key. The fixture embedder computes vectors in process.
 
 ## Video
 

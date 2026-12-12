@@ -4,7 +4,9 @@
 
 *Memento emptor*: "remember, buyer". *Caveat agens*: "let the agent beware".
 
-**Watch** [the demo video](https://www.youtube.com/watch?v=N31hivEIdrc) (2:55) · **Read** [the docs](https://nrynss.github.io/memento-emptor/) · **Try** [the hosted demo](https://memento-emptor.onrender.com/judges)
+**Watch** [the demo video](https://www.youtube.com/watch?v=N31hivEIdrc) (2:55) · **Read** [the docs](https://nrynss.github.io/memento-emptor/) · **Run** [it locally](#run-the-layer-locally)
+
+The hosted demo is offline. Where this README describes it, read that as how it ran during the hackathon.
 
 ## Right on day one for a new shopper
 
@@ -78,11 +80,7 @@ Orders, approval and double-buy protection stay in your agent, on the toolkit's 
 
 ### The hosted demo
 
-The demo runs against hosted services. No setup is needed to read it.
-
-- The layer and the ledger app: `https://memento-emptor.onrender.com`
-- The merchant app: `https://memento-merchant.onrender.com`
-- The judges' start-here page: `https://memento-emptor.onrender.com/judges`
+The hosted demo is offline. It ran during the hackathon as two Render services: one for the layer and the ledger app, one for the merchant app. The [demo video](https://www.youtube.com/watch?v=N31hivEIdrc) shows it, and the steps below run the layer on your machine.
 
 The ledger without a shopper token replays the demo story from fixtures and labels itself a replay. With a shopper link token it reads the layer live. The recorded run is [demo/RUN-6.md](demo/RUN-6.md), with per-step evidence in [demo/evidence/run-6/](demo/evidence/run-6/).
 
